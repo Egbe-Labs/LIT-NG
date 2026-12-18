@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "count": 50,
+  "questions": [
+    {
+      "id": "D01",
+      "question": "Does Section 214 of the original 1999 Constitution establish the Nigeria Police Force?"
+    },
+    {
+      "id": "D02",
+      "question": "Does the original Section 214 expressly permit every state to establish its own separate police force?"
+    },
+    {
+      "id": "D03",
+      "question": "Does the Sixth Constitutional Alteration Bill 2026 propose the establishment of State Police Services?"
+    },
+    {
+      "id": "D04",
+      "question": "Does the Sixth Constitutional Alteration Bill propose abolishing the Nigeria Police Force entirely?"
+    },
+    {
+      "id": "D05",
+      "question": "Does the Sixth Constitutional Alteration Bill propose amendments to Section 214 of the Constitution?"
+    },
+    {
+      "id": "D06",
+      "question": "Is the Sixth Constitutional Alteration document in the corpus presented as an enacted Act rather than a Bill?"
+    },
+    {
+      "id": "D07",
+      "question": "Does the proposed Sixth Alteration address the financing of state policing institutions?"
+    },
+    {
+      "id": "D08",
+      "question": "Under Section 9 of the original Constitution, can the President unilaterally amend the Constitution without legislative approval?"
+    },
+    {
+      "id": "D09",
+      "question": "Does the original Constitution establish the Police Service Commission as a constitutional body?"
+    },
+    {
+      "id": "D10",
+      "question": "Does Section 6 of the original Constitution vest judicial powers exclusively in the President?"
+    },
+    {
+      "id": "D11",
+      "question": "Does the Pension Reform Act 2014 repeal the Pension Reform Act 2004?"
+    },
+    {
+      "id": "D12",
+      "question": "Does the Pension Reform Act 2014 prescribe a standard minimum employer pension contribution of 5%?"
+    },
+    {
+      "id": "D13",
+      "question": "Does the Pension Reform Act 2014 prescribe a standard minimum employee pension contribution of 8%?"
+    },
+    {
+      "id": "D14",
+      "question": "Does the Pension Reform Act 2014 permit an employer to retain deducted pension contributions indefinitely?"
+    },
+    {
+      "id": "D15",
+      "question": "Does the Pension Reform Act 2014 require employers covered by the relevant provision to maintain group life insurance for employees?"
+    },
+    {
+      "id": "D16",
+      "question": "Does the Pension Reform Act 2014 prescribe a standard minimum employee contribution of 15%?"
+    },
+    {
+      "id": "D17",
+      "question": "Does the Pension Reform Act 2014 permit an employer to bear the full pension contribution, subject to the statutory minimum?"
+    },
+    {
+      "id": "D18",
+      "question": "Does the Pension Reform Act 2014 require an employer bearing the full contribution to contribute only 8% of the employee's monthly emoluments?"
+    },
+    {
+      "id": "D19",
+      "question": "Does the Pension Reform Act 2014 establish penalties for delayed remittance of pension contributions?"
+    },
+    {
+      "id": "D20",
+      "question": "Does the Pension Reform Act 2014 permit an employee to maintain multiple Retirement Savings Accounts simultaneously as a general rule?"
+    },
+    {
+      "id": "D21",
+      "question": "Does the Petroleum Industry Act 2021 establish the Nigerian Upstream Petroleum Regulatory Commission?"
+    },
+    {
+      "id": "D22",
+      "question": "Does the Petroleum Industry Act 2021 designate the Nigerian Upstream Petroleum Regulatory Commission as the sole regulator of every upstream, midstream and downstream petroleum activity?"
+    },
+    {
+      "id": "D23",
+      "question": "Does the Petroleum Industry Act 2021 provide for the establishment of petroleum host community development trusts?"
+    },
+    {
+      "id": "D24",
+      "question": "Does the Petroleum Industry Act 2021 transfer ownership of all Nigerian petroleum resources directly to individual host communities?"
+    },
+    {
+      "id": "D25",
+      "question": "Does the Petroleum Industry Act 2021 provide for the incorporation of Nigerian National Petroleum Company Limited?"
+    },
+    {
+      "id": "D26",
+      "question": "Does the Petroleum Industry Act 2021 prescribe a 10% host community development trust contribution based on the settlor's preceding annual operating expenditure?"
+    },
+    {
+      "id": "D27",
+      "question": "Does the Petroleum Industry Act 2021 contain provisions governing petroleum royalties?"
+    },
+    {
+      "id": "D28",
+      "question": "Does the Petroleum Industry Act 2021 designate the Nigerian Midstream and Downstream Petroleum Regulatory Authority as the exclusive regulator of upstream petroleum operations?"
+    },
+    {
+      "id": "D29",
+      "question": "Does the National Oil Spill Detection and Response Agency Act 2006 establish an agency responsible for oil spill preparedness and response?"
+    },
+    {
+      "id": "D30",
+      "question": "Does the Nigerian Minerals and Mining Act 2007 vest ownership of all mineral resources exclusively in the owners of the land where they are discovered?"
+    },
+    {
+      "id": "D31",
+      "question": "Does the Nigeria Tax Act 2025 contain provisions governing hydrocarbon taxation?"
+    },
+    {
+      "id": "D32",
+      "question": "Does the Nigeria Tax Administration Act 2025 abolish all tax filing obligations for petroleum companies?"
+    },
+    {
+      "id": "D33",
+      "question": "Does the Nigeria Tax Administration Act 2025 contain specific provisions concerning upstream petroleum tax returns?"
+    },
+    {
+      "id": "D34",
+      "question": "Does the Nigeria Tax Act 2025 prescribe a general value added tax rate of 20%?"
+    },
+    {
+      "id": "D35",
+      "question": "Does the Nigeria Revenue Service (Establishment) Act 2025 establish the Nigeria Revenue Service?"
+    },
+    {
+      "id": "D36",
+      "question": "Does the Nigeria Tax Administration Act 2025 prohibit taxpayers from objecting to every tax assessment?"
+    },
+    {
+      "id": "D37",
+      "question": "Does the Nigeria Tax Administration Act 2025 contain provisions governing petroleum royalty administration?"
+    },
+    {
+      "id": "D38",
+      "question": "Is the Joint Revenue Board document contained in the corpus presented as an enacted Act rather than a Bill?"
+    },
+    {
+      "id": "D39",
+      "question": "Does the Nigeria Tax Administration Act 2025 contain a provision addressing conflicts with other laws?"
+    },
+    {
+      "id": "D40",
+      "question": "Does the Nigeria Tax Administration Act 2025 expressly exempt every company from maintaining tax-related records?"
+    },
+    {
+      "id": "D41",
+      "question": "Does the Freedom of Information Act 2011 establish a right of access to information subject to statutory exceptions?"
+    },
+    {
+      "id": "D42",
+      "question": "Does the Freedom of Information Act 2011 require an applicant to demonstrate a specific personal interest in requested information in every case?"
+    },
+    {
+      "id": "D43",
+      "question": "Does Section 84 of the Evidence Act 2011 provide for the admissibility of computer-generated evidence subject to specified conditions?"
+    },
+    {
+      "id": "D44",
+      "question": "Does the Evidence Act 2011 categorically prohibit the admission of all computer-generated documents?"
+    },
+    {
+      "id": "D45",
+      "question": "Does the Anti-Torture Act 2017 prohibit torture?"
+    },
+    {
+      "id": "D46",
+      "question": "Does the Anti-Torture Act 2017 recognise a public emergency as a general legal justification for torture?"
+    },
+    {
+      "id": "D47",
+      "question": "Does the Economic and Financial Crimes Commission Establishment Act 2004 empower the Commission to investigate economic and financial crimes?"
+    },
+    {
+      "id": "D48",
+      "question": "Does the Fiscal Responsibility Act 2007 authorise unrestricted public borrowing without statutory conditions?"
+    },
+    {
+      "id": "D49",
+      "question": "Does the Compulsory, Free Universal Basic Education Act 2004 provide for free and compulsory basic education?"
+    },
+    {
+      "id": "D50",
+      "question": "Does the Child's Rights Act 2003 generally define a child as a person below 21 years of age?"
+    }
+  ]
+}

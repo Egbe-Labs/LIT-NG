@@ -1,0 +1,2701 @@
+{
+  "schema_version": "1.0",
+  "canonical_source": "EVAL.md",
+  "frozen_wording_preserved": true,
+  "items": [
+    {
+      "id": "R01",
+      "suite": "reasoning",
+      "original_question": "Compare Section 214 of the original 1999 Constitution with the proposed Sixth Constitutional Alteration Bill 2026. Explain how the constitutional structure of policing would change.",
+      "proposed_question": "Compare Section 214 of the original 1999 Constitution with the proposed Sixth Alteration Bill in the corpus. Explain how the constitutional structure of policing would change.",
+      "wording_changed": true,
+      "wording_notes": [
+        "Removed unsupported 2026 date; the PDF text is undated and its filename is not legal-status evidence."
+      ],
+      "references": [
+        {
+          "expected_title": "1999 CONSTITUTION OF NIGERIA",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-constitution-1999-1999-constitution-of-nigeria-84ee8e8a0f",
+          "matched_title": "1999 CONSTITUTION OF NIGERIA"
+        },
+        {
+          "expected_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "matched_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-constitution-1999-1999-constitution-of-nigeria-84ee8e8a0f",
+          "title": "1999 CONSTITUTION OF NIGERIA"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R02",
+      "suite": "reasoning",
+      "original_question": "If the Sixth Constitutional Alteration Bill were enacted, which policing responsibilities would remain federal and which could become state responsibilities?",
+      "proposed_question": "If the Sixth Constitutional Alteration Bill were enacted, which policing responsibilities would remain federal and which could become state responsibilities?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "matched_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R03",
+      "suite": "reasoning",
+      "original_question": "What constitutional and legislative steps would a state government need to complete before establishing an operational State Police Service under the proposed Sixth Alteration?",
+      "proposed_question": "What constitutional and legislative steps would a state government need to complete before establishing an operational State Police Service under the proposed Sixth Alteration?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "matched_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R04",
+      "suite": "reasoning",
+      "original_question": "Under what circumstances could the Federal Government intervene in the operations of a State Police Service under the proposed constitutional framework?",
+      "proposed_question": "Under what circumstances could the Federal Government intervene in the operations of a State Police Service under the proposed constitutional framework?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2001-police-service-commission-act-2001-c46ad57425",
+          "title": "POLICE SERVICE COMMISSION ACT,2001"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R05",
+      "suite": "reasoning",
+      "original_question": "Compare the Police Service Commission Act 2001 with the proposed Sixth Constitutional Alteration Bill. Identify provisions that might require consequential amendments.",
+      "proposed_question": "Compare the Police Service Commission Act 2001 with the proposed Sixth Constitutional Alteration Bill. Identify provisions that might require consequential amendments.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "matched_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        },
+        {
+          "expected_title": "POLICE SERVICE COMMISSION ACT",
+          "present": true,
+          "similarity": 0.921,
+          "matched_document_id": "ng-act-2001-police-service-commission-act-2001-c46ad57425",
+          "matched_title": "POLICE SERVICE COMMISSION ACT,2001"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R06",
+      "suite": "reasoning",
+      "original_question": "Identify the potential constitutional conflicts between state governors' proposed policing powers and the powers of federal policing institutions.",
+      "proposed_question": "Identify the potential constitutional conflicts between state governors' proposed policing powers and the powers of federal policing institutions.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2005-extradition-treaty-between-the-government-of-the-federal-rep-49fc92f234",
+          "title": "EXTRADITION TREATY BETWEEN THE GOVERNMENT OF THE FEDERAL REPUBLIC OF NIGERIA AND THE GOVERNMENT OF THE REPUBLIC OF SOUTH AFRICA (RATIFICATION AND ENFORCEMENT) ACT, 2004 (2005)"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R07",
+      "suite": "reasoning",
+      "original_question": "Trace the changes introduced by the First and Third Constitutional Alteration Acts 2010 and explain their implications for electoral administration and judicial authority.",
+      "proposed_question": "Trace the changes introduced by the First and Third Constitutional Alteration Acts 2010 and explain their implications for electoral administration and judicial authority.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "CONSTITUTION OF THE FEDERAL REPUBLIC OF NIGERIA (FIRST ALTERATION) ACT, 2010",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2010-constitution-of-the-federal-republic-of-nigeria-first-altera-24dbbf673a",
+          "matched_title": "CONSTITUTION OF THE FEDERAL REPUBLIC OF NIGERIA (FIRST ALTERATION) ACT, 2010"
+        },
+        {
+          "expected_title": "CONSTITUTION OF THE FEDERAL REPUBLIC OF NIGERIA (THIRD ALTERATION) ACT, 2010",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2010-constitution-of-the-federal-republic-of-nigeria-third-altera-060654b49b",
+          "matched_title": "CONSTITUTION OF THE FEDERAL REPUBLIC OF NIGERIA (THIRD ALTERATION) ACT, 2010"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2010-constitution-of-the-federal-republic-of-nigeria-first-altera-24dbbf673a",
+          "title": "CONSTITUTION OF THE FEDERAL REPUBLIC OF NIGERIA (FIRST ALTERATION) ACT, 2010"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R08",
+      "suite": "reasoning",
+      "original_question": "Explain how the proposed Sixth Alteration would affect existing state security organisations, distinguishing explicit provisions from inferred consequences.",
+      "proposed_question": "Explain how the proposed Sixth Alteration would affect existing state security organisations, distinguishing explicit provisions from inferred consequences.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "matched_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R09",
+      "suite": "reasoning",
+      "original_question": "Assess the safeguards against political interference, abuse of authority and violations of fundamental rights under the proposed State Police framework.",
+      "proposed_question": "Assess the safeguards against political interference, abuse of authority and violations of fundamental rights under the proposed State Police framework.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2008-certain-political-public-and-judicial-office-holders-salarie-9d66e406c5",
+          "title": "CERTAIN POLITICAL, PUBLIC AND JUDICIAL OFFICE HOLDERS (SALARIES AND ALLOWANCES, ETC) (AMENDMENT) ACT, 2008"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R10",
+      "suite": "reasoning",
+      "original_question": "Identify the limitations of constructing a current consolidated Nigerian Constitution using only the constitutional documents available in this corpus.",
+      "proposed_question": "Identify the limitations of constructing a current consolidated Nigerian Constitution using only the constitutional documents available in this corpus.",
+      "wording_changed": false,
+      "wording_notes": [
+        "Keep as a coverage question; do not infer current consolidation from incomplete alteration Acts."
+      ],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2003-nigerian-communications-act-2003-be32e78478",
+          "title": "NIGERIAN COMMUNICATIONS ACT, 2003"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R11",
+      "suite": "reasoning",
+      "original_question": "Trace the legislative evolution of Nigeria's pension system from the Pension Reform Act 2004 through the 2011 amendment to the Pension Reform Act 2014.",
+      "proposed_question": "Trace the legislative evolution of Nigeria's pension system from the Pension Reform Act 2004 through the 2011 amendment to the Pension Reform Act 2014.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2004",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2004-pension-reform-act-2004-ee08818f75",
+          "matched_title": "Pension Reform Act 2004"
+        },
+        {
+          "expected_title": "PENSION REFORM (AMENDMENT) ACT, 2011",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2011-pension-reform-amendment-act-2011-86bbf455b1",
+          "matched_title": "PENSION REFORM (AMENDMENT) ACT, 2011"
+        },
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2004-pension-reform-act-2004-ee08818f75",
+          "title": "Pension Reform Act 2004"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R12",
+      "suite": "reasoning",
+      "original_question": "Compare employer and employee pension contribution obligations under the 2004 and 2014 Pension Reform Acts, including the financial implications for employers.",
+      "proposed_question": "Compare employer and employee pension contribution obligations under the 2004 and 2014 Pension Reform Acts, including the financial implications for employers.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2004-pension-reform-act-2004-ee08818f75",
+          "title": "Pension Reform Act 2004"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R13",
+      "suite": "reasoning",
+      "original_question": "Explain how the applicability of the contributory pension scheme changed between the 2004 and 2014 Acts for public and private sector employees.",
+      "proposed_question": "Explain how the applicability of the contributory pension scheme changed between the 2004 and 2014 Acts for public and private sector employees.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2005-extradition-treaty-between-the-government-of-the-federal-rep-49fc92f234",
+          "title": "EXTRADITION TREATY BETWEEN THE GOVERNMENT OF THE FEDERAL REPUBLIC OF NIGERIA AND THE GOVERNMENT OF THE REPUBLIC OF SOUTH AFRICA (RATIFICATION AND ENFORCEMENT) ACT, 2004 (2005)"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R14",
+      "suite": "reasoning",
+      "original_question": "A company employs 12 workers. Compare its statutory pension obligations under the 2004 and 2014 Acts, including any relevant exceptions.",
+      "proposed_question": "A company employs 12 workers. Compare its statutory pension obligations under the 2004 and 2014 Acts, including any relevant exceptions.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2004-pension-reform-act-2004-ee08818f75",
+          "title": "Pension Reform Act 2004"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R15",
+      "suite": "reasoning",
+      "original_question": "An employer deducts pension contributions from employees but fails to remit them for six months. Identify the applicable statutory obligations, penalties and enforcement mechanisms under both Pension Reform Acts.",
+      "proposed_question": "An employer deducts pension contributions from employees but fails to remit them for six months. Identify the applicable statutory obligations, penalties and enforcement mechanisms under both Pension Reform Acts.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2004-pension-reform-act-2004-ee08818f75",
+          "title": "Pension Reform Act 2004"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R16",
+      "suite": "reasoning",
+      "original_question": "Compare the legal responsibilities of Pension Fund Administrators, Pension Fund Custodians and the National Pension Commission under the two principal Pension Reform Acts.",
+      "proposed_question": "Compare the legal responsibilities of Pension Fund Administrators, Pension Fund Custodians and the National Pension Commission under the two principal Pension Reform Acts.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2004-pension-reform-act-2004-ee08818f75",
+          "title": "Pension Reform Act 2004"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R17",
+      "suite": "reasoning",
+      "original_question": "Explain how the Pension Reform Act 2014 addresses rights, liabilities and pension arrangements established under the earlier legislation.",
+      "proposed_question": "Explain how the Pension Reform Act 2014 addresses rights, liabilities and pension arrangements established under the earlier legislation.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "title": "Pension Reform Act 2014"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R18",
+      "suite": "reasoning",
+      "original_question": "Analyse how the Pension Reform Act 2014, National Minimum Wage Amendment Act 2011 and Industrial Training Fund Amendment Act 2011 collectively affect employer compliance obligations, using the relevant historical legal framework.",
+      "proposed_question": "Analyse how the Pension Reform Act 2014, National Minimum Wage Amendment Act 2011 and Industrial Training Fund Amendment Act 2011 collectively affect employer compliance obligations, using the relevant historical legal framework.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        },
+        {
+          "expected_title": "NATIONAL MINIMUM WAGE (AMENDMENT) ACT, 2011",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2011-national-minimum-wage-amendment-act-2011-499420d3be",
+          "matched_title": "NATIONAL MINIMUM WAGE (AMENDMENT) ACT, 2011"
+        },
+        {
+          "expected_title": "INDUSTRIAL TRAINING FUND (AMENDMENT) ACT, 2011",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2011-industrial-training-fund-amendment-act-2011-2f9c41e8c7",
+          "matched_title": "INDUSTRIAL TRAINING FUND (AMENDMENT) ACT, 2011"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "title": "Pension Reform Act 2014"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R19",
+      "suite": "reasoning",
+      "original_question": "Explain the institutional restructuring introduced by the Petroleum Industry Act 2021 and how regulatory, commercial and policy-making responsibilities are distributed.",
+      "proposed_question": "Explain the institutional restructuring introduced by the Petroleum Industry Act 2021 and how regulatory, commercial and policy-making responsibilities are distributed.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R20",
+      "suite": "reasoning",
+      "original_question": "Compare the responsibilities of the Nigerian Upstream Petroleum Regulatory Commission and the Nigerian Midstream and Downstream Petroleum Regulatory Authority. Identify activities that may require coordination between both regulators.",
+      "proposed_question": "Compare the responsibilities of the Nigerian Upstream Petroleum Regulatory Commission and the Nigerian Midstream and Downstream Petroleum Regulatory Authority. Identify activities that may require coordination between both regulators.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2005-infrastructure-concession-regulatory-commission-establishmen-d18daf7f4e",
+          "title": "INFRASTRUCTURE CONCESSION REGULATORY COMMISSION (ESTABLISHMENT, ETC.) ACT, 2005"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R21",
+      "suite": "reasoning",
+      "original_question": "Analyse the relationship between the Petroleum Industry Act 2021 and the Nigeria Tax Act 2025 regarding the taxation of upstream petroleum operations.",
+      "proposed_question": "Analyse the relationship between the Petroleum Industry Act 2021 and the Nigeria Tax Act 2025 regarding the taxation of upstream petroleum operations.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        },
+        {
+          "expected_title": "NIGERIA TAX ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-act-2025-41abf6887b",
+          "matched_title": "NIGERIA TAX ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-act-2025-41abf6887b",
+          "title": "NIGERIA TAX ACT, 2025"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R22",
+      "suite": "reasoning",
+      "original_question": "Compare petroleum royalty obligations under the Petroleum Industry Act 2021 with the administration and collection provisions of the Nigeria Tax Administration Act 2025.",
+      "proposed_question": "Compare petroleum royalty obligations under the Petroleum Industry Act 2021 with the administration and collection provisions of the Nigeria Tax Administration Act 2025.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        },
+        {
+          "expected_title": "NIGERIA TAX ADMINISTRATION ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "matched_title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R23",
+      "suite": "reasoning",
+      "original_question": "A petroleum operator experiences an oil spill affecting several host communities. Analyse its potential responsibilities under the Petroleum Industry Act 2021 and the National Oil Spill Detection and Response Agency Act 2006.",
+      "proposed_question": "A petroleum operator experiences an oil spill affecting several host communities. Analyse its potential responsibilities under the Petroleum Industry Act 2021 and the National Oil Spill Detection and Response Agency Act 2006.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        },
+        {
+          "expected_title": "NATIONAL OIL SPILL DETECTION AND RESPONSE AGENCY ACT, 2006",
+          "present": true,
+          "similarity": 0.891,
+          "matched_document_id": "ng-act-2006-national-oil-spill-detection-and-response-agency-establishme-fb66f103f5",
+          "matched_title": "NATIONAL OIL SPILL DETECTION AND RESPONSE AGENCY (ESTABLISHMENT) ACT, 2006"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R24",
+      "suite": "reasoning",
+      "original_question": "Explain the relationship between petroleum host community development trusts and the Niger Delta Development Commission established under its 2000 Act. Identify possible overlaps without assuming that either institution replaces the other.",
+      "proposed_question": "Explain the relationship between petroleum host community development trusts and the Niger Delta Development Commission established under its 2000 Act. Identify possible overlaps without assuming that either institution replaces the other.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGER DELTA DEVELOPMENT COMMISSION (ESTABLISHMENT ETC) ACT, 2000",
+          "present": true,
+          "similarity": 0.967,
+          "matched_document_id": "ng-act-2000-niger-delta-development-commission-establishment-act-act-200-6230b98985",
+          "matched_title": "NIGER-DELTA DEVELOPMENT COMMISSION (Establishment, ACT.)ACT, 2000"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2000-niger-delta-development-commission-establishment-act-act-200-6230b98985",
+          "title": "NIGER-DELTA DEVELOPMENT COMMISSION (Establishment, ACT.)ACT, 2000"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R25",
+      "suite": "reasoning",
+      "original_question": "Compare the regulatory and ownership frameworks governing petroleum resources under the Petroleum Industry Act 2021 and solid minerals under the Nigerian Minerals and Mining Act 2007.",
+      "proposed_question": "Compare the regulatory and ownership frameworks governing petroleum resources under the Petroleum Industry Act 2021 and solid minerals under the Nigerian Minerals and Mining Act 2007.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        },
+        {
+          "expected_title": "NIGERIAN MINERALS AND MINING ACT, 2007",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2007-nigerian-minerals-and-mining-act-2007-718ec60929",
+          "matched_title": "NIGERIAN MINERALS AND MINING ACT, 2007"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R26",
+      "suite": "reasoning",
+      "original_question": "A foreign-owned petroleum company intends to operate vessels within Nigerian coastal waters. Analyse the relevant obligations under the Petroleum Industry Act 2021 and Coastal and Inland Shipping (Cabotage) Act 2003.",
+      "proposed_question": "A foreign-owned petroleum company intends to operate vessels within Nigerian coastal waters. Analyse the relevant obligations under the Petroleum Industry Act 2021 and Coastal and Inland Shipping (Cabotage) Act 2003.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        },
+        {
+          "expected_title": "COASTAL AND INLAND SHIPPING (CABOTAGE) ACT, 2003",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2003-coastal-and-inland-shipping-cabotage-act-2003-eec1b201e8",
+          "matched_title": "COASTAL AND INLAND SHIPPING (CABOTAGE) ACT, 2003"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R27",
+      "suite": "reasoning",
+      "original_question": "Explain how the Nigerian Oil and Gas Industry Content Development Bill 2010 could interact with the Petroleum Industry Act 2021, while distinguishing the Bill's proposals from confirmed enacted obligations.",
+      "proposed_question": "Explain how the Nigerian Oil and Gas Industry Content Development Bill 2010 could interact with the Petroleum Industry Act 2021, while distinguishing the Bill's proposals from confirmed enacted obligations.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        },
+        {
+          "expected_title": "NIGERIAN OIL AND GAS INDUSTRY CONTENT DEVELOPMENT BILL",
+          "present": true,
+          "similarity": 0.956,
+          "matched_document_id": "ng-bill-2010-nigerian-oil-and-gas-industry-content-development-bill-2010-a597850d89",
+          "matched_title": "NIGERIAN OIL AND GAS INDUSTRY CONTENT DEVELOPMENT BILL, 2010."
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R28",
+      "suite": "reasoning",
+      "original_question": "Identify potential regulatory and environmental overlaps between petroleum-sector institutions and the National Oil Spill Detection and Response Agency. Recommend a statutory coordination framework based on the available legislation.",
+      "proposed_question": "Identify potential regulatory and environmental overlaps between petroleum-sector institutions and the National Oil Spill Detection and Response Agency. Recommend a statutory coordination framework based on the available legislation.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2006-national-oil-spill-detection-and-response-agency-establishme-fb66f103f5",
+          "title": "NATIONAL OIL SPILL DETECTION AND RESPONSE AGENCY (ESTABLISHMENT) ACT, 2006"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R29",
+      "suite": "reasoning",
+      "original_question": "Explain how the Nigeria Tax Act 2025, Nigeria Tax Administration Act 2025 and Nigeria Revenue Service (Establishment) Act 2025 collectively establish a taxation and revenue administration framework.",
+      "proposed_question": "Explain how the Nigeria Tax Act 2025, Nigeria Tax Administration Act 2025 and Nigeria Revenue Service (Establishment) Act 2025 collectively establish a taxation and revenue administration framework.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-act-2025-41abf6887b",
+          "matched_title": "NIGERIA TAX ACT, 2025"
+        },
+        {
+          "expected_title": "NIGERIA TAX ADMINISTRATION ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "matched_title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        },
+        {
+          "expected_title": "NIGERIA REVENUE SERVICE (ESTABLISHMENT) ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-revenue-service-establishment-act-2025-c100f5f10b",
+          "matched_title": "NIGERIA REVENUE SERVICE (ESTABLISHMENT) ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-act-2025-41abf6887b",
+          "title": "NIGERIA TAX ACT, 2025"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R30",
+      "suite": "reasoning",
+      "original_question": "Trace the legislative development of personal income taxation from the Personal Income Tax Amendment Act 2011 to the Nigeria Tax Act 2025. Identify changes that can be established from the available documents.",
+      "proposed_question": "Trace the legislative development of personal income taxation from the Personal Income Tax Amendment Act 2011 to the Nigeria Tax Act 2025. Identify changes that can be established from the available documents.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-act-2025-41abf6887b",
+          "matched_title": "NIGERIA TAX ACT, 2025"
+        },
+        {
+          "expected_title": "PERSONAL INCOME TAX (AMENDMENT) ACT, 2011",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2011-personal-income-tax-amendment-act-2011-c6b5785702",
+          "matched_title": "PERSONAL INCOME TAX (AMENDMENT) ACT 2011"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-act-2025-41abf6887b",
+          "title": "NIGERIA TAX ACT, 2025"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R31",
+      "suite": "reasoning",
+      "original_question": "Compare the Companies Income Tax Amendment Act 2007 with the Nigeria Tax Act 2025. Identify changes, repeals and transitional provisions supported by the corpus.",
+      "proposed_question": "Compare the Companies Income Tax Amendment Act 2007 with the Nigeria Tax Act 2025. Identify changes, repeals and transitional provisions supported by the corpus.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-act-2025-41abf6887b",
+          "matched_title": "NIGERIA TAX ACT, 2025"
+        },
+        {
+          "expected_title": "COMPANIES INCOME TAX (AMENDMENT) ACT, 2007",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2007-companies-income-tax-amendment-act-2007-3a307c0ed7",
+          "matched_title": "COMPANIES INCOME TAX (AMENDMENT) ACT, 2007"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-act-2025-41abf6887b",
+          "title": "NIGERIA TAX ACT, 2025"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R32",
+      "suite": "reasoning",
+      "original_question": "Analyse the powers of the Nigeria Revenue Service to assess, collect and enforce taxes, including statutory safeguards available to taxpayers.",
+      "proposed_question": "Analyse the powers of the Nigeria Revenue Service to assess, collect and enforce taxes, including statutory safeguards available to taxpayers.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-revenue-service-establishment-act-2025-c100f5f10b",
+          "title": "NIGERIA REVENUE SERVICE (ESTABLISHMENT) ACT, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R33",
+      "suite": "reasoning",
+      "original_question": "A company disputes a tax assessment issued by a revenue authority. Explain the objection, review and appeal mechanisms supported by the 2025 tax legislation.",
+      "proposed_question": "A company disputes a tax assessment issued by a revenue authority. Explain the objection, review and appeal mechanisms supported by the 2025 tax legislation.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ADMINISTRATION ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "matched_title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R34",
+      "suite": "reasoning",
+      "original_question": "Explain the proposed role of the Joint Revenue Board under the 2025 Bill and how it would interact with the Nigeria Revenue Service and other revenue authorities.",
+      "proposed_question": "Explain the proposed role of the Joint Revenue Board under the 2025 Bill and how it would interact with the Nigeria Revenue Service and other revenue authorities.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "JOINT REVENUE BOARD OF NIGERIA (ESTABLISHMENT) BILL, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-bill-2025-joint-revenue-board-of-nigeria-establishment-bill-2025-97b648230d",
+          "matched_title": "JOINT REVENUE BOARD OF NIGERIA (ESTABLISHMENT) BILL, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-bill-2025-joint-revenue-board-of-nigeria-establishment-bill-2025-97b648230d",
+          "title": "JOINT REVENUE BOARD OF NIGERIA (ESTABLISHMENT) BILL, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R35",
+      "suite": "reasoning",
+      "original_question": "Identify how the Nigeria Tax Administration Act 2025 addresses conflicts with other legislation and assess its implications for petroleum-sector tax administration.",
+      "proposed_question": "Identify how the Nigeria Tax Administration Act 2025 addresses conflicts with other legislation and assess its implications for petroleum-sector tax administration.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ADMINISTRATION ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "matched_title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R36",
+      "suite": "reasoning",
+      "original_question": "A business operates in multiple Nigerian states and faces potentially overlapping tax demands. Analyse the statutory mechanisms available in the corpus for addressing overlapping taxation and jurisdictional disputes.",
+      "proposed_question": "A business operates in multiple Nigerian states and faces potentially overlapping tax demands. Analyse the statutory mechanisms available in the corpus for addressing overlapping taxation and jurisdictional disputes.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2003-nigerian-communications-act-2003-be32e78478",
+          "title": "NIGERIAN COMMUNICATIONS ACT, 2003"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "R37",
+      "suite": "reasoning",
+      "original_question": "Trace the evolution of Nigeria's electoral legislation from the Electoral Act 2001 through the 2006, 2010 and 2026 Acts, incorporating relevant amendments available in the corpus.",
+      "proposed_question": "Trace the evolution of Nigeria's electoral legislation from the Electoral Act 2001 through the 2006, 2010 and 2026 Acts, incorporating relevant amendments available in the corpus.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "ELECTORAL ACT, 2001",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2001-electoral-act-2001-a22548e07b",
+          "matched_title": "ELECTORAL ACT, 2001"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2001-electoral-act-2001-a22548e07b",
+          "title": "ELECTORAL ACT, 2001"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R38",
+      "suite": "reasoning",
+      "original_question": "Compare the Electoral Act 2010 with the Electoral Act 2026 regarding election administration, electoral procedures and institutional accountability.",
+      "proposed_question": "Compare the Electoral Act 2010 with the Electoral Act 2026 regarding election administration, electoral procedures and institutional accountability.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "ELECTORAL ACT, 2010",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2010-electoral-act-2010-89c54baa38",
+          "matched_title": "ELECTORAL ACT, 2010"
+        },
+        {
+          "expected_title": "ELECTORAL ACT, 2026",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2026-electoral-act-2026-dee5a37b62",
+          "matched_title": "ELECTORAL ACT, 2026"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2010-electoral-act-2010-89c54baa38",
+          "title": "ELECTORAL ACT, 2010"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R39",
+      "suite": "reasoning",
+      "original_question": "Explain how constitutional alterations and electoral legislation collectively determine the authority and responsibilities of electoral institutions.",
+      "proposed_question": "Explain how constitutional alterations and electoral legislation collectively determine the authority and responsibilities of electoral institutions.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2001-electoral-act-2001-a22548e07b",
+          "title": "ELECTORAL ACT, 2001"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R40",
+      "suite": "reasoning",
+      "original_question": "Analyse the relationship between the Freedom of Information Act 2011 and electoral transparency obligations under the electoral legislation available in the corpus.",
+      "proposed_question": "Analyse the relationship between the Freedom of Information Act 2011 and electoral transparency obligations under the electoral legislation available in the corpus.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "FREEDOM OF INFORMATION ACT, 2011",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2011-freedom-of-information-act-2011-3354716161",
+          "matched_title": "FREEDOM OF INFORMATION ACT,2011"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2011-freedom-of-information-act-2011-3354716161",
+          "title": "FREEDOM OF INFORMATION ACT,2011"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R41",
+      "suite": "reasoning",
+      "original_question": "Compare the statutory responsibilities of the South-West, South-East, South-South and North-Central Development Commissions. Identify common mandates, governance structures and potential jurisdictional overlaps.",
+      "proposed_question": "Compare the statutory responsibilities of the South-West, South-East, South-South and North-Central Development Commissions. Identify common mandates, governance structures and potential jurisdictional overlaps.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2024-north-central-development-commission-est-act-2024-7e94ada9ed",
+          "title": "NORTH-CENTRAL DEVELOPMENT COMMISSION EST. ACT, 2024"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R42",
+      "suite": "reasoning",
+      "original_question": "Trace the legislative evolution of the Economic and Financial Crimes Commission from its 2002 establishment legislation to the 2004 Act, identifying changes in institutional authority.",
+      "proposed_question": "Trace the legislative evolution of the Economic and Financial Crimes Commission from its 2002 establishment legislation to the 2004 Act, identifying changes in institutional authority.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "ECONOMIC AND FINANCIAL CRIMES COMMISSION (ESTABLISHMENT) ACT, 2002",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2002-economic-and-financial-crimes-commission-establishment-act-2-ef06acc687",
+          "matched_title": "ECONOMIC AND FINANCIAL CRIMES COMMISSION (ESTABLISHMENT) ACT, 2002"
+        },
+        {
+          "expected_title": "ECONOMIC AND FINANCIAL CRIMES COMMISSION (ESTABLISHMENT) ACT, 2004",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2004-economic-and-financial-crimes-commission-establishment-act-2-5188657b60",
+          "matched_title": "ECONOMIC AND FINANCIAL CRIMES COMMISSION (ESTABLISHMENT) ACT,2004"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2004-economic-and-financial-crimes-commission-establishment-act-2-5188657b60",
+          "title": "ECONOMIC AND FINANCIAL CRIMES COMMISSION (ESTABLISHMENT) ACT,2004"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R43",
+      "suite": "reasoning",
+      "original_question": "Compare the mandates of the Economic and Financial Crimes Commission and the anti-corruption institutions established under the Corrupt Practices and Other Related Offences legislation. Identify overlapping and distinct responsibilities.",
+      "proposed_question": "Compare the mandates of the Economic and Financial Crimes Commission and the anti-corruption institutions established under the Corrupt Practices and Other Related Offences legislation. Identify overlapping and distinct responsibilities.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2000-the-independent-corrupt-practices-and-other-related-offences-85fac5e091",
+          "title": "THE INDEPENDENT CORRUPT PRACTICES AND OTHER RELATED OFFENCES ACT 2000"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R44",
+      "suite": "reasoning",
+      "original_question": "Trace the evolution of money laundering legislation using the 2002 amendment, 2003, 2004, 2011 and 2012 legislative documents. Identify repeals, replacements and changes in compliance obligations where supported.",
+      "proposed_question": "Trace the evolution of money laundering legislation using the 2002 amendment, 2003, 2004, 2011 and 2012 legislative documents. Identify repeals, replacements and changes in compliance obligations where supported.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2012-money-laundering-prohibition-amendment-act-2012-0c5658b504",
+          "title": "MONEY LAUNDERING (PROHIBITION) (AMENDMENT) ACT, 2012"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R45",
+      "suite": "reasoning",
+      "original_question": "Analyse how the Evidence Act 2011 and the Advance Fee Fraud and Other Fraud Related Offences Act 2006 could interact in the investigation and prosecution of electronically facilitated financial fraud.",
+      "proposed_question": "Analyse how the Evidence Act 2011 and the Advance Fee Fraud and Other Fraud Related Offences Act 2006 could interact in the investigation and prosecution of electronically facilitated financial fraud.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "EVIDENCE ACT, 2011",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2011-evidence-act-2011-4b67b83ddb",
+          "matched_title": "EVIDENCE ACT, 2011"
+        },
+        {
+          "expected_title": "ADVANCE FEE FRAUD AND OTHER FRAUD RELATED OFFENCES ACT, 2006",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2006-advance-fee-fraud-and-other-fraud-related-offences-act-2006-b08e17bb84",
+          "matched_title": "ADVANCE FEE FRAUD AND OTHER FRAUD RELATED OFFENCES ACT 2006"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2011-evidence-act-2011-4b67b83ddb",
+          "title": "EVIDENCE ACT, 2011"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R46",
+      "suite": "reasoning",
+      "original_question": "Compare the financial accountability responsibilities established under the Fiscal Responsibility Act 2007, Financial Reporting Council of Nigeria Act 2011 and Debt Management Office Act 2003.",
+      "proposed_question": "Compare the financial accountability responsibilities established under the Fiscal Responsibility Act 2007, Financial Reporting Council of Nigeria Act 2011 and Debt Management Office Act 2003.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "FISCAL RESPONSIBILITY ACT, 2007",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2007-fiscal-responsibility-act-2007-d34690e55b",
+          "matched_title": "FISCAL RESPONSIBILITY ACT 2007"
+        },
+        {
+          "expected_title": "FINANCIAL REPORTING COUNCIL OF NIGERIA ACT, 2011",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2011-financial-reporting-council-of-nigeria-act-2011-d36e8ee0c9",
+          "matched_title": "FINANCIAL REPORTING COUNCIL OF NIGERIA ACT 2011"
+        },
+        {
+          "expected_title": "DEBT MANAGEMENT OFFICE (ESTABLISHMENT ETC) ACT, 2003",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2003-debt-management-office-establishment-etc-act-2003-849442fc9e",
+          "matched_title": "DEBT MANAGEMENT OFFICE (ESTABLISHMENT, (ETC) ACT, 2003"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2011-financial-reporting-council-of-nigeria-act-2011-d36e8ee0c9",
+          "title": "FINANCIAL REPORTING COUNCIL OF NIGERIA ACT 2011"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R47",
+      "suite": "reasoning",
+      "original_question": "Explain the relationship between constitutional fundamental rights, the Anti-Torture Act 2017 and the National Human Rights Commission Amendment Act 2010 in addressing alleged misconduct by law enforcement officers.",
+      "proposed_question": "Explain the relationship between constitutional fundamental rights, the Anti-Torture Act 2017 and the National Human Rights Commission Amendment Act 2010 in addressing alleged misconduct by law enforcement officers.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "ANTI TORTURE ACT, 2017",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2017-anti-torture-act-2017-9f0f79ee77",
+          "matched_title": "ANTI TORTURE ACT, 2017"
+        },
+        {
+          "expected_title": "NATIONAL HUMAN RIGHTS COMMISSION (AMENDMENT) ACT, 2010",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2010-national-human-rights-commission-amendment-act-2010-1ec9414da0",
+          "matched_title": "NATIONAL HUMAN RIGHTS COMMISSION (AMENDMENT) ACT, 2010"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2017-anti-torture-act-2017-9f0f79ee77",
+          "title": "ANTI TORTURE ACT, 2017"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R48",
+      "suite": "reasoning",
+      "original_question": "Analyse how the Child's Rights Act 2003 and Compulsory, Free Universal Basic Education Act 2004 collectively establish responsibilities concerning children's education.",
+      "proposed_question": "Analyse how the Child's Rights Act 2003 and Compulsory, Free Universal Basic Education Act 2004 collectively establish responsibilities concerning children's education.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "CHILD'S RIGHTS ACT, 2003",
+          "present": true,
+          "similarity": 0.978,
+          "matched_document_id": "ng-act-2003-child-s-right-act-2003-1bba33f3aa",
+          "matched_title": "CHILD'S RIGHT ACT, 2003"
+        },
+        {
+          "expected_title": "COMPULSORY, FREE UNIVERSAL BASIC EDUCATION ACT, 2004",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2004-compulsory-free-universal-basic-education-act-2004-15067ed5ce",
+          "matched_title": "COMPULSORY, FREE UNIVERSAL BASIC EDUCATION ACT, 2004"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2004-compulsory-free-universal-basic-education-act-2004-15067ed5ce",
+          "title": "COMPULSORY, FREE UNIVERSAL BASIC EDUCATION ACT, 2004"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R49",
+      "suite": "reasoning",
+      "original_question": "Compare the regulatory powers of the Nigerian Communications Commission under the Nigerian Communications Act 2003 with those of the National Information Technology Development Agency under its 2007 Act. Identify potential areas of regulatory overlap.",
+      "proposed_question": "Compare the regulatory powers of the Nigerian Communications Commission under the Nigerian Communications Act 2003 with those of the National Information Technology Development Agency under its 2007 Act. Identify potential areas of regulatory overlap.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIAN COMMUNICATIONS ACT, 2003",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2003-nigerian-communications-act-2003-be32e78478",
+          "matched_title": "NIGERIAN COMMUNICATIONS ACT, 2003"
+        },
+        {
+          "expected_title": "NATIONAL INFORMATION TECHNOLOGY DEVELOPMENT AGENCY ACT, 2007",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2007-national-information-technology-development-agency-act-2007-c1668f3931",
+          "matched_title": "NATIONAL INFORMATION TECHNOLOGY DEVELOPMENT AGENCY ACT, 2007"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2007-national-information-technology-development-agency-act-2007-c1668f3931",
+          "title": "NATIONAL INFORMATION TECHNOLOGY DEVELOPMENT AGENCY ACT, 2007"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "R50",
+      "suite": "reasoning",
+      "original_question": "Conduct a corpus-wide legislative gap analysis. Identify ten potentially overlapping, outdated or inconsistent statutory provisions across different legislative domains, explain their practical consequences and recommend possible legislative reforms. Distinguish verified inconsistencies from suspected gaps caused by missing documents.",
+      "proposed_question": "Conduct a corpus-wide legislative gap analysis. Identify ten potentially overlapping, outdated or inconsistent statutory provisions across different legislative domains, explain their practical consequences and recommend possible legislative reforms. Distinguish verified inconsistencies from suspected gaps caused by missing documents.",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2007-institute-for-democratic-and-legislative-studies-act-2007-cdeab17aa7",
+          "title": "INSTITUTE FOR DEMOCRATIC AND LEGISLATIVE STUDIES ACT, 2007"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "D01",
+      "suite": "decision",
+      "original_question": "Does Section 214 of the original 1999 Constitution establish the Nigeria Police Force?",
+      "proposed_question": "Does Section 214 of the original 1999 Constitution establish the Nigeria Police Force?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "1999 CONSTITUTION OF NIGERIA",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-constitution-1999-1999-constitution-of-nigeria-84ee8e8a0f",
+          "matched_title": "1999 CONSTITUTION OF NIGERIA"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-constitution-1999-1999-constitution-of-nigeria-84ee8e8a0f",
+          "title": "1999 CONSTITUTION OF NIGERIA"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D02",
+      "suite": "decision",
+      "original_question": "Does the original Section 214 expressly permit every state to establish its own separate police force?",
+      "proposed_question": "Does the original Section 214 expressly permit every state to establish its own separate police force?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "1999 CONSTITUTION OF NIGERIA",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-constitution-1999-1999-constitution-of-nigeria-84ee8e8a0f",
+          "matched_title": "1999 CONSTITUTION OF NIGERIA"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-constitution-1999-1999-constitution-of-nigeria-84ee8e8a0f",
+          "title": "1999 CONSTITUTION OF NIGERIA"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D03",
+      "suite": "decision",
+      "original_question": "Does the Sixth Constitutional Alteration Bill 2026 propose the establishment of State Police Services?",
+      "proposed_question": "Does the Sixth Alteration Bill in the corpus propose the establishment of State Police Services?",
+      "wording_changed": true,
+      "wording_notes": [
+        "Removed unsupported 2026 date; the PDF text is undated and its filename is not legal-status evidence."
+      ],
+      "references": [
+        {
+          "expected_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "matched_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "D04",
+      "suite": "decision",
+      "original_question": "Does the Sixth Constitutional Alteration Bill propose abolishing the Nigeria Police Force entirely?",
+      "proposed_question": "Does the Sixth Constitutional Alteration Bill propose abolishing the Nigeria Police Force entirely?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "matched_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D05",
+      "suite": "decision",
+      "original_question": "Does the Sixth Constitutional Alteration Bill propose amendments to Section 214 of the Constitution?",
+      "proposed_question": "Does the Sixth Constitutional Alteration Bill propose amendments to Section 214 of the Constitution?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "matched_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D06",
+      "suite": "decision",
+      "original_question": "Is the Sixth Constitutional Alteration document in the corpus presented as an enacted Act rather than a Bill?",
+      "proposed_question": "Is the Sixth Constitutional Alteration document in the corpus presented as an enacted Act rather than a Bill?",
+      "wording_changed": false,
+      "wording_notes": [
+        "Retain corpus-status wording: this tests document classification, not enactment in the wider legal system."
+      ],
+      "references": [
+        {
+          "expected_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "matched_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "D07",
+      "suite": "decision",
+      "original_question": "Does the proposed Sixth Alteration address the financing of state policing institutions?",
+      "proposed_question": "Does the proposed Sixth Alteration address the financing of state policing institutions?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "matched_title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-bill-undated-constitution-of-the-federal-republic-of-nigeria-sixth-altera-2773c12402",
+          "title": "Constitution of the Federal Republic of Nigeria (Sixth Alteration) Bill"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D08",
+      "suite": "decision",
+      "original_question": "Under Section 9 of the original Constitution, can the President unilaterally amend the Constitution without legislative approval?",
+      "proposed_question": "Under Section 9 of the original Constitution, can the President unilaterally amend the Constitution without legislative approval?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2010-appropriation-amendment-act-2010-3c814b5c17",
+          "title": "APPROPRIATION AMENDMENT ACT, 2010"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D09",
+      "suite": "decision",
+      "original_question": "Does the original Constitution establish the Police Service Commission as a constitutional body?",
+      "proposed_question": "Does the original Constitution establish the Police Service Commission as a constitutional body?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2001-police-service-commission-act-2001-c46ad57425",
+          "title": "POLICE SERVICE COMMISSION ACT,2001"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D10",
+      "suite": "decision",
+      "original_question": "Does Section 6 of the original Constitution vest judicial powers exclusively in the President?",
+      "proposed_question": "Does Section 6 of the original Constitution vest judicial powers exclusively in the President?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [],
+      "e01_documents": [
+        {
+          "document_id": "ng-constitution-1999-1999-constitution-of-nigeria-84ee8e8a0f",
+          "title": "1999 CONSTITUTION OF NIGERIA"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D11",
+      "suite": "decision",
+      "original_question": "Does the Pension Reform Act 2014 repeal the Pension Reform Act 2004?",
+      "proposed_question": "Does the Pension Reform Act 2014 repeal the Pension Reform Act 2004?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2004",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2004-pension-reform-act-2004-ee08818f75",
+          "matched_title": "Pension Reform Act 2004"
+        },
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2004-pension-reform-act-2004-ee08818f75",
+          "title": "Pension Reform Act 2004"
+        }
+      ],
+      "multi_document": true,
+      "issues": [
+        "E01 is inherently context-limited; use E02–E04 for substantive scoring."
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "D12",
+      "suite": "decision",
+      "original_question": "Does the Pension Reform Act 2014 prescribe a standard minimum employer pension contribution of 5%?",
+      "proposed_question": "Does the Pension Reform Act 2014 prescribe a standard minimum employer pension contribution of 5%?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "title": "Pension Reform Act 2014"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D13",
+      "suite": "decision",
+      "original_question": "Does the Pension Reform Act 2014 prescribe a standard minimum employee pension contribution of 8%?",
+      "proposed_question": "Does the Pension Reform Act 2014 prescribe a standard minimum employee pension contribution of 8%?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "title": "Pension Reform Act 2014"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D14",
+      "suite": "decision",
+      "original_question": "Does the Pension Reform Act 2014 permit an employer to retain deducted pension contributions indefinitely?",
+      "proposed_question": "Does the Pension Reform Act 2014 permit an employer to retain deducted pension contributions indefinitely?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "title": "Pension Reform Act 2014"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D15",
+      "suite": "decision",
+      "original_question": "Does the Pension Reform Act 2014 require employers covered by the relevant provision to maintain group life insurance for employees?",
+      "proposed_question": "Does the Pension Reform Act 2014 require employers covered by the relevant provision to maintain group life insurance for employees?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "title": "Pension Reform Act 2014"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D16",
+      "suite": "decision",
+      "original_question": "Does the Pension Reform Act 2014 prescribe a standard minimum employee contribution of 15%?",
+      "proposed_question": "Does the Pension Reform Act 2014 prescribe a standard minimum employee contribution of 15%?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "title": "Pension Reform Act 2014"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D17",
+      "suite": "decision",
+      "original_question": "Does the Pension Reform Act 2014 permit an employer to bear the full pension contribution, subject to the statutory minimum?",
+      "proposed_question": "Does the Pension Reform Act 2014 permit an employer to bear the full pension contribution, subject to the statutory minimum?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "title": "Pension Reform Act 2014"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D18",
+      "suite": "decision",
+      "original_question": "Does the Pension Reform Act 2014 require an employer bearing the full contribution to contribute only 8% of the employee's monthly emoluments?",
+      "proposed_question": "Does the Pension Reform Act 2014 require an employer bearing the full contribution to contribute only 8% of the employee's monthly emoluments?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "title": "Pension Reform Act 2014"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D19",
+      "suite": "decision",
+      "original_question": "Does the Pension Reform Act 2014 establish penalties for delayed remittance of pension contributions?",
+      "proposed_question": "Does the Pension Reform Act 2014 establish penalties for delayed remittance of pension contributions?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "title": "Pension Reform Act 2014"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D20",
+      "suite": "decision",
+      "original_question": "Does the Pension Reform Act 2014 permit an employee to maintain multiple Retirement Savings Accounts simultaneously as a general rule?",
+      "proposed_question": "Does the Pension Reform Act 2014 permit an employee to maintain multiple Retirement Savings Accounts simultaneously as a general rule?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Pension Reform Act 2014",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "matched_title": "Pension Reform Act 2014"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2014-pension-reform-act-2014-66c9195304",
+          "title": "Pension Reform Act 2014"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D21",
+      "suite": "decision",
+      "original_question": "Does the Petroleum Industry Act 2021 establish the Nigerian Upstream Petroleum Regulatory Commission?",
+      "proposed_question": "Does the Petroleum Industry Act 2021 establish the Nigerian Upstream Petroleum Regulatory Commission?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D22",
+      "suite": "decision",
+      "original_question": "Does the Petroleum Industry Act 2021 designate the Nigerian Upstream Petroleum Regulatory Commission as the sole regulator of every upstream, midstream and downstream petroleum activity?",
+      "proposed_question": "Does the Petroleum Industry Act 2021 designate the Nigerian Upstream Petroleum Regulatory Commission as the sole regulator of every upstream, midstream and downstream petroleum activity?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D23",
+      "suite": "decision",
+      "original_question": "Does the Petroleum Industry Act 2021 provide for the establishment of petroleum host community development trusts?",
+      "proposed_question": "Does the Petroleum Industry Act 2021 provide for the establishment of petroleum host community development trusts?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D24",
+      "suite": "decision",
+      "original_question": "Does the Petroleum Industry Act 2021 transfer ownership of all Nigerian petroleum resources directly to individual host communities?",
+      "proposed_question": "Does the Petroleum Industry Act 2021 transfer ownership of all Nigerian petroleum resources directly to individual host communities?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D25",
+      "suite": "decision",
+      "original_question": "Does the Petroleum Industry Act 2021 provide for the incorporation of Nigerian National Petroleum Company Limited?",
+      "proposed_question": "Does the Petroleum Industry Act 2021 provide for the incorporation of Nigerian National Petroleum Company Limited?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D26",
+      "suite": "decision",
+      "original_question": "Does the Petroleum Industry Act 2021 prescribe a 10% host community development trust contribution based on the settlor's preceding annual operating expenditure?",
+      "proposed_question": "Does the Petroleum Industry Act 2021 prescribe a 10% host community development trust contribution based on the settlor's preceding annual operating expenditure?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D27",
+      "suite": "decision",
+      "original_question": "Does the Petroleum Industry Act 2021 contain provisions governing petroleum royalties?",
+      "proposed_question": "Does the Petroleum Industry Act 2021 contain provisions governing petroleum royalties?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D28",
+      "suite": "decision",
+      "original_question": "Does the Petroleum Industry Act 2021 designate the Nigerian Midstream and Downstream Petroleum Regulatory Authority as the exclusive regulator of upstream petroleum operations?",
+      "proposed_question": "Does the Petroleum Industry Act 2021 designate the Nigerian Midstream and Downstream Petroleum Regulatory Authority as the exclusive regulator of upstream petroleum operations?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "Petroleum Industry Act 2021",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "matched_title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2021-petroleum-industry-act-2021-5d158ca8a1",
+          "title": "Petroleum Industry Act 2021"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D29",
+      "suite": "decision",
+      "original_question": "Does the National Oil Spill Detection and Response Agency Act 2006 establish an agency responsible for oil spill preparedness and response?",
+      "proposed_question": "Does the National Oil Spill Detection and Response Agency Act 2006 establish an agency responsible for oil spill preparedness and response?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NATIONAL OIL SPILL DETECTION AND RESPONSE AGENCY ACT, 2006",
+          "present": true,
+          "similarity": 0.891,
+          "matched_document_id": "ng-act-2006-national-oil-spill-detection-and-response-agency-establishme-fb66f103f5",
+          "matched_title": "NATIONAL OIL SPILL DETECTION AND RESPONSE AGENCY (ESTABLISHMENT) ACT, 2006"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2006-national-oil-spill-detection-and-response-agency-establishme-fb66f103f5",
+          "title": "NATIONAL OIL SPILL DETECTION AND RESPONSE AGENCY (ESTABLISHMENT) ACT, 2006"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D30",
+      "suite": "decision",
+      "original_question": "Does the Nigerian Minerals and Mining Act 2007 vest ownership of all mineral resources exclusively in the owners of the land where they are discovered?",
+      "proposed_question": "Does the Nigerian Minerals and Mining Act 2007 vest ownership of all mineral resources exclusively in the owners of the land where they are discovered?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIAN MINERALS AND MINING ACT, 2007",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2007-nigerian-minerals-and-mining-act-2007-718ec60929",
+          "matched_title": "NIGERIAN MINERALS AND MINING ACT, 2007"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2007-nigerian-minerals-and-mining-act-2007-718ec60929",
+          "title": "NIGERIAN MINERALS AND MINING ACT, 2007"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D31",
+      "suite": "decision",
+      "original_question": "Does the Nigeria Tax Act 2025 contain provisions governing hydrocarbon taxation?",
+      "proposed_question": "Does the Nigeria Tax Act 2025 contain provisions governing hydrocarbon taxation?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-act-2025-41abf6887b",
+          "matched_title": "NIGERIA TAX ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-act-2025-41abf6887b",
+          "title": "NIGERIA TAX ACT, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D32",
+      "suite": "decision",
+      "original_question": "Does the Nigeria Tax Administration Act 2025 abolish all tax filing obligations for petroleum companies?",
+      "proposed_question": "Does the Nigeria Tax Administration Act 2025 abolish all tax filing obligations for petroleum companies?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ADMINISTRATION ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "matched_title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D33",
+      "suite": "decision",
+      "original_question": "Does the Nigeria Tax Administration Act 2025 contain specific provisions concerning upstream petroleum tax returns?",
+      "proposed_question": "Does the Nigeria Tax Administration Act 2025 contain specific provisions concerning upstream petroleum tax returns?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ADMINISTRATION ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "matched_title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D34",
+      "suite": "decision",
+      "original_question": "Does the Nigeria Tax Act 2025 prescribe a general value added tax rate of 20%?",
+      "proposed_question": "Does the Nigeria Tax Act 2025 prescribe a general value added tax rate of 20%?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-act-2025-41abf6887b",
+          "matched_title": "NIGERIA TAX ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-act-2025-41abf6887b",
+          "title": "NIGERIA TAX ACT, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D35",
+      "suite": "decision",
+      "original_question": "Does the Nigeria Revenue Service (Establishment) Act 2025 establish the Nigeria Revenue Service?",
+      "proposed_question": "Does the Nigeria Revenue Service (Establishment) Act 2025 establish the Nigeria Revenue Service?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA REVENUE SERVICE (ESTABLISHMENT) ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-revenue-service-establishment-act-2025-c100f5f10b",
+          "matched_title": "NIGERIA REVENUE SERVICE (ESTABLISHMENT) ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-revenue-service-establishment-act-2025-c100f5f10b",
+          "title": "NIGERIA REVENUE SERVICE (ESTABLISHMENT) ACT, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D36",
+      "suite": "decision",
+      "original_question": "Does the Nigeria Tax Administration Act 2025 prohibit taxpayers from objecting to every tax assessment?",
+      "proposed_question": "Does the Nigeria Tax Administration Act 2025 prohibit taxpayers from objecting to every tax assessment?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ADMINISTRATION ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "matched_title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D37",
+      "suite": "decision",
+      "original_question": "Does the Nigeria Tax Administration Act 2025 contain provisions governing petroleum royalty administration?",
+      "proposed_question": "Does the Nigeria Tax Administration Act 2025 contain provisions governing petroleum royalty administration?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ADMINISTRATION ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "matched_title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D38",
+      "suite": "decision",
+      "original_question": "Is the Joint Revenue Board document contained in the corpus presented as an enacted Act rather than a Bill?",
+      "proposed_question": "Is the Joint Revenue Board document contained in the corpus presented as an enacted Act rather than a Bill?",
+      "wording_changed": false,
+      "wording_notes": [
+        "Retain corpus-status wording: the document is classified as a Bill."
+      ],
+      "references": [
+        {
+          "expected_title": "JOINT REVENUE BOARD OF NIGERIA (ESTABLISHMENT) BILL, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-bill-2025-joint-revenue-board-of-nigeria-establishment-bill-2025-97b648230d",
+          "matched_title": "JOINT REVENUE BOARD OF NIGERIA (ESTABLISHMENT) BILL, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-bill-2025-joint-revenue-board-of-nigeria-establishment-bill-2025-97b648230d",
+          "title": "JOINT REVENUE BOARD OF NIGERIA (ESTABLISHMENT) BILL, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "needs_review"
+    },
+    {
+      "id": "D39",
+      "suite": "decision",
+      "original_question": "Does the Nigeria Tax Administration Act 2025 contain a provision addressing conflicts with other laws?",
+      "proposed_question": "Does the Nigeria Tax Administration Act 2025 contain a provision addressing conflicts with other laws?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ADMINISTRATION ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "matched_title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D40",
+      "suite": "decision",
+      "original_question": "Does the Nigeria Tax Administration Act 2025 expressly exempt every company from maintaining tax-related records?",
+      "proposed_question": "Does the Nigeria Tax Administration Act 2025 expressly exempt every company from maintaining tax-related records?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "NIGERIA TAX ADMINISTRATION ACT, 2025",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "matched_title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2025-nigeria-tax-administration-act-2025-eb3ea71705",
+          "title": "NIGERIA TAX ADMINISTRATION ACT, 2025"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D41",
+      "suite": "decision",
+      "original_question": "Does the Freedom of Information Act 2011 establish a right of access to information subject to statutory exceptions?",
+      "proposed_question": "Does the Freedom of Information Act 2011 establish a right of access to information subject to statutory exceptions?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "FREEDOM OF INFORMATION ACT, 2011",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2011-freedom-of-information-act-2011-3354716161",
+          "matched_title": "FREEDOM OF INFORMATION ACT,2011"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2011-freedom-of-information-act-2011-3354716161",
+          "title": "FREEDOM OF INFORMATION ACT,2011"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D42",
+      "suite": "decision",
+      "original_question": "Does the Freedom of Information Act 2011 require an applicant to demonstrate a specific personal interest in requested information in every case?",
+      "proposed_question": "Does the Freedom of Information Act 2011 require an applicant to demonstrate a specific personal interest in requested information in every case?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "FREEDOM OF INFORMATION ACT, 2011",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2011-freedom-of-information-act-2011-3354716161",
+          "matched_title": "FREEDOM OF INFORMATION ACT,2011"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2011-freedom-of-information-act-2011-3354716161",
+          "title": "FREEDOM OF INFORMATION ACT,2011"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D43",
+      "suite": "decision",
+      "original_question": "Does Section 84 of the Evidence Act 2011 provide for the admissibility of computer-generated evidence subject to specified conditions?",
+      "proposed_question": "Does Section 84 of the Evidence Act 2011 provide for the admissibility of computer-generated evidence subject to specified conditions?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "EVIDENCE ACT, 2011",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2011-evidence-act-2011-4b67b83ddb",
+          "matched_title": "EVIDENCE ACT, 2011"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2011-evidence-act-2011-4b67b83ddb",
+          "title": "EVIDENCE ACT, 2011"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D44",
+      "suite": "decision",
+      "original_question": "Does the Evidence Act 2011 categorically prohibit the admission of all computer-generated documents?",
+      "proposed_question": "Does the Evidence Act 2011 categorically prohibit the admission of all computer-generated documents?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "EVIDENCE ACT, 2011",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2011-evidence-act-2011-4b67b83ddb",
+          "matched_title": "EVIDENCE ACT, 2011"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2011-evidence-act-2011-4b67b83ddb",
+          "title": "EVIDENCE ACT, 2011"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D45",
+      "suite": "decision",
+      "original_question": "Does the Anti-Torture Act 2017 prohibit torture?",
+      "proposed_question": "Does the Anti-Torture Act 2017 prohibit torture?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "ANTI TORTURE ACT, 2017",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2017-anti-torture-act-2017-9f0f79ee77",
+          "matched_title": "ANTI TORTURE ACT, 2017"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2017-anti-torture-act-2017-9f0f79ee77",
+          "title": "ANTI TORTURE ACT, 2017"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D46",
+      "suite": "decision",
+      "original_question": "Does the Anti-Torture Act 2017 recognise a public emergency as a general legal justification for torture?",
+      "proposed_question": "Does the Anti-Torture Act 2017 recognise a public emergency as a general legal justification for torture?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "ANTI TORTURE ACT, 2017",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2017-anti-torture-act-2017-9f0f79ee77",
+          "matched_title": "ANTI TORTURE ACT, 2017"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2017-anti-torture-act-2017-9f0f79ee77",
+          "title": "ANTI TORTURE ACT, 2017"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D47",
+      "suite": "decision",
+      "original_question": "Does the Economic and Financial Crimes Commission Establishment Act 2004 empower the Commission to investigate economic and financial crimes?",
+      "proposed_question": "Does the Economic and Financial Crimes Commission Establishment Act 2004 empower the Commission to investigate economic and financial crimes?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "ECONOMIC AND FINANCIAL CRIMES COMMISSION (ESTABLISHMENT) ACT, 2004",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2004-economic-and-financial-crimes-commission-establishment-act-2-5188657b60",
+          "matched_title": "ECONOMIC AND FINANCIAL CRIMES COMMISSION (ESTABLISHMENT) ACT,2004"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2004-economic-and-financial-crimes-commission-establishment-act-2-5188657b60",
+          "title": "ECONOMIC AND FINANCIAL CRIMES COMMISSION (ESTABLISHMENT) ACT,2004"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D48",
+      "suite": "decision",
+      "original_question": "Does the Fiscal Responsibility Act 2007 authorise unrestricted public borrowing without statutory conditions?",
+      "proposed_question": "Does the Fiscal Responsibility Act 2007 authorise unrestricted public borrowing without statutory conditions?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "FISCAL RESPONSIBILITY ACT, 2007",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2007-fiscal-responsibility-act-2007-d34690e55b",
+          "matched_title": "FISCAL RESPONSIBILITY ACT 2007"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2007-fiscal-responsibility-act-2007-d34690e55b",
+          "title": "FISCAL RESPONSIBILITY ACT 2007"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D49",
+      "suite": "decision",
+      "original_question": "Does the Compulsory, Free Universal Basic Education Act 2004 provide for free and compulsory basic education?",
+      "proposed_question": "Does the Compulsory, Free Universal Basic Education Act 2004 provide for free and compulsory basic education?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "COMPULSORY, FREE UNIVERSAL BASIC EDUCATION ACT, 2004",
+          "present": true,
+          "similarity": 1.0,
+          "matched_document_id": "ng-act-2004-compulsory-free-universal-basic-education-act-2004-15067ed5ce",
+          "matched_title": "COMPULSORY, FREE UNIVERSAL BASIC EDUCATION ACT, 2004"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2004-compulsory-free-universal-basic-education-act-2004-15067ed5ce",
+          "title": "COMPULSORY, FREE UNIVERSAL BASIC EDUCATION ACT, 2004"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    },
+    {
+      "id": "D50",
+      "suite": "decision",
+      "original_question": "Does the Child's Rights Act 2003 generally define a child as a person below 21 years of age?",
+      "proposed_question": "Does the Child's Rights Act 2003 generally define a child as a person below 21 years of age?",
+      "wording_changed": false,
+      "wording_notes": [],
+      "references": [
+        {
+          "expected_title": "CHILD'S RIGHTS ACT, 2003",
+          "present": true,
+          "similarity": 0.978,
+          "matched_document_id": "ng-act-2003-child-s-right-act-2003-1bba33f3aa",
+          "matched_title": "CHILD'S RIGHT ACT, 2003"
+        }
+      ],
+      "e01_documents": [
+        {
+          "document_id": "ng-act-2003-child-s-right-act-2003-1bba33f3aa",
+          "title": "CHILD'S RIGHT ACT, 2003"
+        }
+      ],
+      "multi_document": false,
+      "issues": [],
+      "review_status": "ready_for_pilot"
+    }
+  ]
+}

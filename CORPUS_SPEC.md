@@ -1,0 +1,6 @@
+# Corpus v1
+Use LIT_NG_Corpus_v1.zip separately; extract into data/corpus/. 178 PDFs, previously reported 6,541 pages and approximately 3.34M tokens (characters/4, not actual provider tokenisation). Validate counts and hashes on import. Keep original archive untouched.
+
+Retain Acts, amendments, Bills, Constitution, alteration Acts/Bills, historical/repealed laws. From Unclassified retain only Constitution; exclude handbook, event publication and motion. Exact duplicates removed; near duplicates not yet checked. Supplemental PIA 2021, PRA 2004/2014 and Sixth Alteration Bill included; existing tax copies retained.
+
+ZIP contains Legislation/, manifest.csv, reconciliation.csv, text_quality.csv, corpus.jsonl and README.txt. Manifest fields: document_id,title,year,category,archive_path,source,source_url,sha256,classification_basis. JSONL page records include document_id,title,page,citation_id,text; inspect full schema on import. Citation example SUP-PIA-2021:p1. Page number is PDF page, not necessarily printed page. Classification and legal status provisional. Preserve page IDs during repairs; record extraction method and version. PRA 2014 garbled; previously reported 330 low-text pages need inspection, not automatic OCR. Never send defective text as verified evidence.

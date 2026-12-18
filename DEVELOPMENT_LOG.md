@@ -1,0 +1,71 @@
+# Development progress log
+
+## 2026-12-16
+
+- Read the required handoff documents and confirmed all FR-01 through FR-10 remain in scope.
+- Independently inventoried the NASS archive: 180 PDFs total (176 Legislation, 4 Unclassified).
+- Confirmed the only retained Unclassified item should be the 1999 Constitution.
+- Located five supplemental PDFs: PIA 2021, PRA 2004, PRA 2014, Nigeria Tax Act 2025, and the Sixth Alteration Bill.
+- Added the first reproducible corpus preparation implementation and unit tests.
+- Assumption: an archive path under `Legislation/Acts` is evidence of NASS classification, but not sufficient proof of current legal force. Manifest status therefore remains `enacted_status_unverified` pending legal-status validation.
+- Assumption: the Sixth Alteration supplemental PDF is proposed legislation and is classified as a Bill regardless of ambiguous filename wording.
+- Environment blocker encountered: sandboxed Windows processes failed with error 1920. Read-only inspection and development commands required the approved outside-sandbox execution path.
+- First full extraction found at least one malformed PDF content stream. The pipeline was updated to preserve the page, record its extraction error, and require OCR rather than abort the corpus build.
+- First completed build independently reproduced 178 included PDFs and 6,541 pages. It found four exact duplicates and excluded three non-Constitution Unclassified PDFs.
+- The first extraction yielded 22,938,196 characters (5,734,549 characters/4), not the reported ~3.34M estimate. Layout-mode whitespace was a material contributor, so plain text became the primary extraction mode for a fair rerun.
+- The supplemental file named `Nigeria-Tax-Act-2025.pdf` is byte-identical to the archive's `NIGERIA TAX ADMINISTRATION ACT, 2025`; it is excluded as an exact duplicate and the misleading source filename remains visible in reconciliation.
+- Added curated supplemental metadata so the misspelled Sixth Alteration filename is unambiguously classified as a proposed Bill, never enacted law.
+- Final plain-text run: 178 documents, 6,541 pages, 13,035,112 characters and 3,258,778 chars/4 estimated tokens. The estimate is ~2.4% below the reported ~3.34M; counts were not forced.
+- Confirmed staged PDFs match manifest SHA-256 hashes. Found 339 OCR candidates and 473 heuristic encoding warnings; PRA 2014 pages 60–61 require inspection.
+- Confirmed the Second, Fourth and Fifth constitutional Alteration Acts are absent. The Sixth document remains a proposed Bill.
+- Verified the current official SubQ API contract and implemented an isolated Chat Completions adapter. Tests are mocked and explicitly not live; no credential or paid call was used.
+- Built the first competition-facing React/Vite frontend vertical slice. It exposes Ask LIT, evidence, trace-map and corpus-health views; uses verified corpus metrics; and labels its constitutional example as demonstration analysis rather than a live Savant result.
+- Production frontend build passed. Desktop and mobile pixel captures were inspected; responsive overflow found in the first mobile capture was corrected.
+- Integrated `EVAL.md` as the canonical evaluation specification. Added frozen question dataset generation, isolated unverified ground truth, E01–E04 context assembly, Savant run capture, independent evidence validation, binary/reasoning scoring, cost and latency accounting, and Markdown report generation.
+- Evaluation integrity rule: formal scoring is blocked until independent reviewers verify statutory evidence. Ground truth is never loaded into the inference runner.
+- Implemented the end-to-end full-context vertical slice: FastAPI request orchestration, 178-document context assembly, Savant structured request, local exact-excerpt citation validation, status/coverage warnings and interactive React rendering.
+- Live smoke test passed against `subq-savant-1.4` (51 prompt, 26 completion tokens).
+- Approved live full-corpus run completed with 4,156,407 provider-reported prompt tokens, 5,169 completion tokens, 316.944 seconds latency and `finish_reason=stop`. Application context was not truncated.
+- The first full run returned eight document-level citations and no structured claims. Four excerpts resolved uniquely to exact local pages; four remain unverifiable. The UI displays this 50% citation validity and does not promote unverifiable evidence.
+- Tightened future structured output to require page-level `:pN` IDs plus non-empty claims and citations. Cached the audited first run so the demo can render without another large-context charge.
+- Added full-context preflight estimates, explicit confirmation for uncached questions, per-question SHA-256 caches, asynchronous trace jobs and frontend progress polling. Cached questions do not trigger a provider call.
+- Added a deterministic corpus-derived knowledge graph: 249 nodes (178 documents, 71 rule-based entities) and 389 evidence-labelled relationships. Textual mentions and unresolved amendment language are explicitly distinguished from verified legal relationships.
+- Hardened provider disconnects into controlled job errors; the system never retries a large-context request silently.
+- Ran three preserved live E01 pilot iterations for D01–D02. The pilots exposed two routing gaps and one strict-format failure; explicit original-Constitution routing fixed them. Final pilot returned valid `D01: YES` and `D02: NO` using the correct 137-page Constitution, with full document provenance and usage recorded.
+- Formal pilot scoring remains blocked pending independent human ground-truth review; local corpus review is recorded as provisional only.
+- Audited all 100 frozen evaluation questions for corpus-source availability, wording, Bill/Act status, E01 routing and multi-document suitability. All referenced-source occurrences matched the corpus; no E01 document mismatches remain.
+- Preserved canonical wording and recorded proposed corrections separately. R01 and D03 remove the unsupported `2026` date from the Sixth Alteration Bill description; R10, D06 and D38 retain explicit coverage/classification cautions.
+- Audit result: 61 items ready for pilot, 35 inherently multi-document items correctly marked E01 context-limited, and 5 wording/status caution records (with overlap). All 25 tests pass.
+- Built a page-provenance section/subsection candidate index and a separate 100-item human ground-truth review queue. Refined duplicate handling selects operative section 214 at Constitution PDF page 76 over the contents-page entry.
+- PRA 2014 remains encoding-defective and is excluded from section evidence until targeted OCR/repair; it is not silently presented as verified statutory text.
+- Installed Tesseract 5.5.3 locally and completed targeted OCR of all 62 PRA 2014 pages at 250 DPI. The original PDF remained unchanged. OCR produced 138,497 characters with mean garble score 0.00089; output remains `ocr_unverified` pending PDF comparison.
+- Created `corpus_repaired.jsonl` as a separate 6,541-page overlay with 62 repaired PRA pages, original-text hashes, stable page/citation IDs and extraction provenance. The immutable base `corpus.jsonl` was not modified.
+- Recovered 120 ordered PRA 2014 section candidates; contribution section 4 resolves to PDF page 8. Application, evaluation and graph inputs now use the repaired overlay while preserving explicit OCR verification status.
+- First fresh repaired-corpus full-context request ended with a provider `RemoteDisconnected` after about six minutes. The controlled job error was preserved and no automatic retry occurred. Full-context assembly was then whitespace-compacted without dropping documents, pages, citation IDs or statutory text to reduce transport/token overhead before any approved retry.
+
+## 2026-12-18 — Trace history, benchmarks and trace-linked graphs
+
+- Added `GET /api/history`, sourced only from successful, non-empty trace cache records bound to the current corpus hash. Failed, incomplete and stale-corpus runs are excluded.
+- Added `GET /api/benchmarks`, exposing all 50 reasoning and 50 binary questions plus the four context configurations without loading or exposing the independent ground-truth dataset.
+- Added frontend navigation and views for **History** and **Benchmarks**. Historical runs show the complete returned output, claims, citations, warnings and provider metadata; benchmark questions can be opened directly in Ask LIT.
+- Replaced the disconnected graph experience for trace results with an evidence graph attached to every live and historical trace: question → claims → cited provisions/documents, with local citation status and corpus gaps visible.
+- Added backend tests for successful-run filtering, corpus-hash binding and non-exposure of benchmark answers.
+- Verification: Vite production build passed. Python test execution is blocked on this host because Windows denies reads from locally installed pytest packages; the runtime also lacks project dependencies, so the full backend suite has not been claimed as passing.
+
+## 2026-12-18 — Corpus-wide law-to-law knowledge graph
+
+- Replaced the agency/word-mention graph with a genuine legislative network containing only corpus law documents as nodes.
+- Added directed, evidence-bearing relationships for `amends`, `repeals`, `replaces`, `implements`, `operates_under` and `references`; title-derived amendment links are dashed and explicitly marked for review.
+- Rebuilt `data/corpus/knowledge_graph.json`: 178 law nodes, 75 connected laws and 87 directed links. Bills, enacted-status-unverified Acts and the Constitution remain distinct document categories; missing laws are not fabricated as nodes.
+- Replaced the frontend graph page with a large SVG network using arrowheads, cross-links, relationship colours, law search, relationship filters, zoom controls, node/edge selection and a cited-evidence inspector.
+- Kept trace-specific evidence graphs separate from the corpus-wide legislative graph.
+- Verification: 9 targeted backend tests passed and the Vite production build passed.
+
+## 2026-12-18 — Selectable multi-question benchmark batches
+
+- Verified from SubQ documentation that Savant has no separately documented Batch API; it supports multiple questions in one Chat Completions/Responses prompt and strict structured array output.
+- Added manual benchmark selection and 10/20/30/50 presets scoped to the visible reasoning or binary suite.
+- Added full-corpus batch preflight, explicit cost/risk confirmation, asynchronous execution, exact question-ID completeness checks, local citation-ID validation and persistent machine-readable results under `evals/results/ui-batches/`.
+- Ground-truth files are never loaded into the batch inference path. Provider disconnects are marked `provider_outcome_unknown`, record that tokens may have been consumed and are never retried automatically.
+- Verification: 39 backend tests passed, frontend production build passed, and a non-inference 10-question preflight verified 178 documents / 6,541 pages / approximately 3.45M estimated input tokens.
+

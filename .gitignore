@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+data/
+source documents/
+*.zip
+*.zip.*
+*.chatgptdownload
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+.test-deps/
+.runtime-deps/
+sk-*.txt
+node_modules/
+frontend/dist/
+evals/results/
+.next/

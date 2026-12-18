@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "count": 50,
+  "questions": [
+    {
+      "id": "R01",
+      "question": "Compare Section 214 of the original 1999 Constitution with the proposed Sixth Constitutional Alteration Bill 2026. Explain how the constitutional structure of policing would change."
+    },
+    {
+      "id": "R02",
+      "question": "If the Sixth Constitutional Alteration Bill were enacted, which policing responsibilities would remain federal and which could become state responsibilities?"
+    },
+    {
+      "id": "R03",
+      "question": "What constitutional and legislative steps would a state government need to complete before establishing an operational State Police Service under the proposed Sixth Alteration?"
+    },
+    {
+      "id": "R04",
+      "question": "Under what circumstances could the Federal Government intervene in the operations of a State Police Service under the proposed constitutional framework?"
+    },
+    {
+      "id": "R05",
+      "question": "Compare the Police Service Commission Act 2001 with the proposed Sixth Constitutional Alteration Bill. Identify provisions that might require consequential amendments."
+    },
+    {
+      "id": "R06",
+      "question": "Identify the potential constitutional conflicts between state governors' proposed policing powers and the powers of federal policing institutions."
+    },
+    {
+      "id": "R07",
+      "question": "Trace the changes introduced by the First and Third Constitutional Alteration Acts 2010 and explain their implications for electoral administration and judicial authority."
+    },
+    {
+      "id": "R08",
+      "question": "Explain how the proposed Sixth Alteration would affect existing state security organisations, distinguishing explicit provisions from inferred consequences."
+    },
+    {
+      "id": "R09",
+      "question": "Assess the safeguards against political interference, abuse of authority and violations of fundamental rights under the proposed State Police framework."
+    },
+    {
+      "id": "R10",
+      "question": "Identify the limitations of constructing a current consolidated Nigerian Constitution using only the constitutional documents available in this corpus."
+    },
+    {
+      "id": "R11",
+      "question": "Trace the legislative evolution of Nigeria's pension system from the Pension Reform Act 2004 through the 2011 amendment to the Pension Reform Act 2014."
+    },
+    {
+      "id": "R12",
+      "question": "Compare employer and employee pension contribution obligations under the 2004 and 2014 Pension Reform Acts, including the financial implications for employers."
+    },
+    {
+      "id": "R13",
+      "question": "Explain how the applicability of the contributory pension scheme changed between the 2004 and 2014 Acts for public and private sector employees."
+    },
+    {
+      "id": "R14",
+      "question": "A company employs 12 workers. Compare its statutory pension obligations under the 2004 and 2014 Acts, including any relevant exceptions."
+    },
+    {
+      "id": "R15",
+      "question": "An employer deducts pension contributions from employees but fails to remit them for six months. Identify the applicable statutory obligations, penalties and enforcement mechanisms under both Pension Reform Acts."
+    },
+    {
+      "id": "R16",
+      "question": "Compare the legal responsibilities of Pension Fund Administrators, Pension Fund Custodians and the National Pension Commission under the two principal Pension Reform Acts."
+    },
+    {
+      "id": "R17",
+      "question": "Explain how the Pension Reform Act 2014 addresses rights, liabilities and pension arrangements established under the earlier legislation."
+    },
+    {
+      "id": "R18",
+      "question": "Analyse how the Pension Reform Act 2014, National Minimum Wage Amendment Act 2011 and Industrial Training Fund Amendment Act 2011 collectively affect employer compliance obligations, using the relevant historical legal framework."
+    },
+    {
+      "id": "R19",
+      "question": "Explain the institutional restructuring introduced by the Petroleum Industry Act 2021 and how regulatory, commercial and policy-making responsibilities are distributed."
+    },
+    {
+      "id": "R20",
+      "question": "Compare the responsibilities of the Nigerian Upstream Petroleum Regulatory Commission and the Nigerian Midstream and Downstream Petroleum Regulatory Authority. Identify activities that may require coordination between both regulators."
+    },
+    {
+      "id": "R21",
+      "question": "Analyse the relationship between the Petroleum Industry Act 2021 and the Nigeria Tax Act 2025 regarding the taxation of upstream petroleum operations."
+    },
+    {
+      "id": "R22",
+      "question": "Compare petroleum royalty obligations under the Petroleum Industry Act 2021 with the administration and collection provisions of the Nigeria Tax Administration Act 2025."
+    },
+    {
+      "id": "R23",
+      "question": "A petroleum operator experiences an oil spill affecting several host communities. Analyse its potential responsibilities under the Petroleum Industry Act 2021 and the National Oil Spill Detection and Response Agency Act 2006."
+    },
+    {
+      "id": "R24",
+      "question": "Explain the relationship between petroleum host community development trusts and the Niger Delta Development Commission established under its 2000 Act. Identify possible overlaps without assuming that either institution replaces the other."
+    },
+    {
+      "id": "R25",
+      "question": "Compare the regulatory and ownership frameworks governing petroleum resources under the Petroleum Industry Act 2021 and solid minerals under the Nigerian Minerals and Mining Act 2007."
+    },
+    {
+      "id": "R26",
+      "question": "A foreign-owned petroleum company intends to operate vessels within Nigerian coastal waters. Analyse the relevant obligations under the Petroleum Industry Act 2021 and Coastal and Inland Shipping (Cabotage) Act 2003."
+    },
+    {
+      "id": "R27",
+      "question": "Explain how the Nigerian Oil and Gas Industry Content Development Bill 2010 could interact with the Petroleum Industry Act 2021, while distinguishing the Bill's proposals from confirmed enacted obligations."
+    },
+    {
+      "id": "R28",
+      "question": "Identify potential regulatory and environmental overlaps between petroleum-sector institutions and the National Oil Spill Detection and Response Agency. Recommend a statutory coordination framework based on the available legislation."
+    },
+    {
+      "id": "R29",
+      "question": "Explain how the Nigeria Tax Act 2025, Nigeria Tax Administration Act 2025 and Nigeria Revenue Service (Establishment) Act 2025 collectively establish a taxation and revenue administration framework."
+    },
+    {
+      "id": "R30",
+      "question": "Trace the legislative development of personal income taxation from the Personal Income Tax Amendment Act 2011 to the Nigeria Tax Act 2025. Identify changes that can be established from the available documents."
+    },
+    {
+      "id": "R31",
+      "question": "Compare the Companies Income Tax Amendment Act 2007 with the Nigeria Tax Act 2025. Identify changes, repeals and transitional provisions supported by the corpus."
+    },
+    {
+      "id": "R32",
+      "question": "Analyse the powers of the Nigeria Revenue Service to assess, collect and enforce taxes, including statutory safeguards available to taxpayers."
+    },
+    {
+      "id": "R33",
+      "question": "A company disputes a tax assessment issued by a revenue authority. Explain the objection, review and appeal mechanisms supported by the 2025 tax legislation."
+    },
+    {
+      "id": "R34",
+      "question": "Explain the proposed role of the Joint Revenue Board under the 2025 Bill and how it would interact with the Nigeria Revenue Service and other revenue authorities."
+    },
+    {
+      "id": "R35",
+      "question": "Identify how the Nigeria Tax Administration Act 2025 addresses conflicts with other legislation and assess its implications for petroleum-sector tax administration."
+    },
+    {
+      "id": "R36",
+      "question": "A business operates in multiple Nigerian states and faces potentially overlapping tax demands. Analyse the statutory mechanisms available in the corpus for addressing overlapping taxation and jurisdictional disputes."
+    },
+    {
+      "id": "R37",
+      "question": "Trace the evolution of Nigeria's electoral legislation from the Electoral Act 2001 through the 2006, 2010 and 2026 Acts, incorporating relevant amendments available in the corpus."
+    },
+    {
+      "id": "R38",
+      "question": "Compare the Electoral Act 2010 with the Electoral Act 2026 regarding election administration, electoral procedures and institutional accountability."
+    },
+    {
+      "id": "R39",
+      "question": "Explain how constitutional alterations and electoral legislation collectively determine the authority and responsibilities of electoral institutions."
+    },
+    {
+      "id": "R40",
+      "question": "Analyse the relationship between the Freedom of Information Act 2011 and electoral transparency obligations under the electoral legislation available in the corpus."
+    },
+    {
+      "id": "R41",
+      "question": "Compare the statutory responsibilities of the South-West, South-East, South-South and North-Central Development Commissions. Identify common mandates, governance structures and potential jurisdictional overlaps."
+    },
+    {
+      "id": "R42",
+      "question": "Trace the legislative evolution of the Economic and Financial Crimes Commission from its 2002 establishment legislation to the 2004 Act, identifying changes in institutional authority."
+    },
+    {
+      "id": "R43",
+      "question": "Compare the mandates of the Economic and Financial Crimes Commission and the anti-corruption institutions established under the Corrupt Practices and Other Related Offences legislation. Identify overlapping and distinct responsibilities."
+    },
+    {
+      "id": "R44",
+      "question": "Trace the evolution of money laundering legislation using the 2002 amendment, 2003, 2004, 2011 and 2012 legislative documents. Identify repeals, replacements and changes in compliance obligations where supported."
+    },
+    {
+      "id": "R45",
+      "question": "Analyse how the Evidence Act 2011 and the Advance Fee Fraud and Other Fraud Related Offences Act 2006 could interact in the investigation and prosecution of electronically facilitated financial fraud."
+    },
+    {
+      "id": "R46",
+      "question": "Compare the financial accountability responsibilities established under the Fiscal Responsibility Act 2007, Financial Reporting Council of Nigeria Act 2011 and Debt Management Office Act 2003."
+    },
+    {
+      "id": "R47",
+      "question": "Explain the relationship between constitutional fundamental rights, the Anti-Torture Act 2017 and the National Human Rights Commission Amendment Act 2010 in addressing alleged misconduct by law enforcement officers."
+    },
+    {
+      "id": "R48",
+      "question": "Analyse how the Child's Rights Act 2003 and Compulsory, Free Universal Basic Education Act 2004 collectively establish responsibilities concerning children's education."
+    },
+    {
+      "id": "R49",
+      "question": "Compare the regulatory powers of the Nigerian Communications Commission under the Nigerian Communications Act 2003 with those of the National Information Technology Development Agency under its 2007 Act. Identify potential areas of regulatory overlap."
+    },
+    {
+      "id": "R50",
+      "question": "Conduct a corpus-wide legislative gap analysis. Identify ten potentially overlapping, outdated or inconsistent statutory provisions across different legislative domains, explain their practical consequences and recommend possible legislative reforms. Distinguish verified inconsistencies from suspected gaps caused by missing documents."
+    }
+  ]
+}

@@ -2,6 +2,13 @@
 
 Don't just search the law. Trace it.
 
+LIT NG is a legislative intelligence tool for tracing amendments, dependencies,
+and potential conflicts across laws, with claims tied to source pages. It uses
+Subquadratic Savant for long-context legislative reasoning. In a successful live
+trace on the Nigerian demonstration corpus, Savant processed 4,156,407 input
+tokens across 178 PDFs and 6,541 pages. The tool is designed for use with
+legislative collections from any jurisdiction.
+
 ## Corpus reconstruction
 
 Original source PDFs remain unchanged under `source documents/`. Rebuild the

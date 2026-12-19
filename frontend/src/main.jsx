@@ -716,8 +716,10 @@ function BenchmarksView({ onTrace }) {
   const [query, setQuery] = useState("");
   const [error, setError] = useState("");
   const [selectedIds, setSelectedIds] = useState(new Set());
+  const [contextMode, setContextMode] = useState("domain");
   const [batchState, setBatchState] = useState(null);
   const [batchRunning, setBatchRunning] = useState(false);
+  const [pastBatches, setPastBatches] = useState([]);
   useEffect(() => {
     fetch("http://127.0.0.1:8000/api/benchmarks")
       .then((r) =>
@@ -728,8 +730,10 @@ function BenchmarksView({ onTrace }) {
       )
       .then(setData)
       .catch((e) => setError(e.message));
+    fetch("http://127.0.0.1:8000/api/benchmarks/batches")
+      .then((r)=>r.json()).then((x)=>setPastBatches(x.runs || [])).catch(()=>{});
   }, []);
-  if (error)
+  if (error && !data)
     return (
       <div className="page-view">
         <div className="api-error">{error}</div>
@@ -761,20 +765,21 @@ function BenchmarksView({ onTrace }) {
   }
   async function runBatch() {
     if (!selectedIds.size) return;
-    setError(""); setBatchRunning(true); setBatchState({ status: "preflight", phase: "Estimating full-context batch…" });
+    setError(""); setBatchRunning(true); setBatchState({ status: "preflight", phase: "Estimating batch context…" });
     try {
-      const request = { question_ids: [...selectedIds], reasoning_effort: "high", confirm_large_context: false };
+      const request = { question_ids: [...selectedIds], context_mode: contextMode, reasoning_effort: "low", confirm_large_context: false };
       const preResponse = await fetch("http://127.0.0.1:8000/api/benchmarks/batches/preflight", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(request) });
       const pre = await preResponse.json();
       if (!preResponse.ok) throw new Error(pre.detail || "Batch preflight failed");
       const cost = pre.pricing_configured ? ` Estimated maximum cost: $${pre.estimated_max_cost_usd}.` : " Pricing is not configured locally; check the SubQ console.";
-      if (!window.confirm(`Send ${pre.question_count} selected questions with ${pre.pages.toLocaleString()} corpus pages in one Savant request?${cost}\n\n${pre.risk}`)) { setBatchState(null); return; }
+      if (!window.confirm(`Send ${pre.question_count} selected questions in ${pre.requests} Savant request${pre.requests === 1 ? "" : "s"} using ${pre.context_configuration === "full_corpus" ? "the full corpus" : "up to eight relevant laws per group"} (up to ${pre.pages.toLocaleString()} pages per request)?${cost}\n\n${pre.risk}`)) { setBatchState(null); return; }
       const response = await fetch("http://127.0.0.1:8000/api/benchmarks/batches", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...request, confirm_large_context: true }) });
       const created = await response.json(); if (!response.ok) throw new Error(created.detail?.message || created.detail || "Batch creation failed");
       let job;
       do { await new Promise((resolve) => setTimeout(resolve, 2500)); const poll = await fetch(`http://127.0.0.1:8000/api/benchmarks/batches/${created.job_id}`); job = await poll.json(); setBatchState(job); } while (job.status === "queued" || job.status === "running");
-      if (job.status === "error") throw new Error(`${job.error}${job.phase === "provider_outcome_unknown" ? " Tokens may have been consumed; this batch was not retried." : ""}`);
+      if (job.status === "error" || job.status === "partial") throw new Error(`${job.error}${job.status === "partial" ? ` ${job.completed_questions} completed answers were saved below.` : ""}${job.phase === "provider_outcome_unknown" ? " Tokens may have been consumed; the failed group was not retried." : ""}`);
       setBatchState(job);
+      fetch("http://127.0.0.1:8000/api/benchmarks/batches").then((r)=>r.json()).then((x)=>setPastBatches(x.runs || [])).catch(()=>{});
     } catch (e) { setError(e.message); }
     finally { setBatchRunning(false); }
   }
@@ -785,6 +790,7 @@ function BenchmarksView({ onTrace }) {
         <b>COMPETITION EVALUATION SUITE</b>
       </div>
       <h1>Benchmarks</h1>
+      {error && <div className="api-error"><CircleAlert size={16}/><span>{error}</span></div>}
       <p>
         All {data.count} preserved questions. Expected answers remain isolated
         from model requests and are not exposed here.
@@ -830,9 +836,11 @@ function BenchmarksView({ onTrace }) {
       <div className="batch-toolbar">
         <div><b>{selectedIds.size}</b><span> selected</span></div>
         <div className="batch-presets"><span>SELECT</span>{[10,20,30,50].map((size)=><button key={size} onClick={()=>selectBatchSize(size)}>{size}</button>)}<button onClick={()=>setSelectedIds(new Set())}>Clear</button></div>
+        <label>Context <select value={contextMode} onChange={(e)=>setContextMode(e.target.value)}><option value="domain">Relevant laws (faster)</option><option value="full">Full corpus (experimental)</option></select></label>
         <button className="run batch-run" disabled={!selectedIds.size || batchRunning} onClick={runBatch}>{batchRunning?"Batch running…":`Run selected batch`} <ArrowRight size={14}/></button>
       </div>
-      {batchState && <div className="batch-status"><b>{batchState.status === "completed" ? "Batch complete" : batchState.phase?.replaceAll("_", " ")}</b>{batchState.result?.provider&&<span>{batchState.result.provider.model} · {Math.round(batchState.result.provider.latency_seconds)}s · {batchState.result.provider.usage?.prompt_tokens?.toLocaleString()} input tokens</span>}</div>}
+      {batchState && <div className="batch-status"><b>{batchState.status === "completed" ? "Batch complete" : batchState.status === "partial" ? "Batch partially complete" : batchState.status === "error" ? "Batch failed" : batchState.phase?.replaceAll("_", " ")}</b><span>{batchState.completed_questions || batchState.result?.answers?.length || 0} of {batchState.preflight?.question_count || selectedIds.size} answers saved</span>{batchState.error&&<span>{batchState.error}</span>}{batchState.result?.provider&&<span>{batchState.result.provider.model} · {batchState.result.provider.usage?.prompt_tokens?.toLocaleString() || "—"} input tokens</span>}</div>}
+      {pastBatches.length > 0 && <div className="batch-status"><b>Saved batch runs</b>{pastBatches.map((run)=><button key={run.job_id} onClick={async()=>{const response=await fetch(`http://127.0.0.1:8000/api/benchmarks/batches/${run.job_id}`);setBatchState(await response.json())}}>{run.status} · {run.completed_questions}/{run.question_ids.length} answers · {run.context_configuration?.replaceAll("_"," ")} · {run.job_id.slice(0,8)}</button>)}</div>}
       <div className="benchmark-list">
         {questions.map((item) => (
           <article key={item.id} className={selectedIds.has(item.id)?"selected":""}>
@@ -896,7 +904,7 @@ function App() {
           : " API price variables are not configured; check your SubQ account.";
         if (
           !window.confirm(
-            `This uncached question will send ${pre.documents} documents, ${pre.pages.toLocaleString()} pages and about ${pre.estimated_input_tokens.toLocaleString()} input tokens to Savant.${cost}\n\nProceed?`,
+            `This uncached question will send ${pre.documents} documents, ${pre.pages.toLocaleString()} pages and about ${pre.estimated_input_tokens.toLocaleString()} input tokens to Savant. ${pre.context_mode === "graph_scoped" ? "This conflict scan uses selected pages from graph-linked laws and is not exhaustive." : ""}${cost}\n\nProceed?`,
           )
         ) {
           setJobPhase("");
@@ -908,7 +916,7 @@ function App() {
       setJobPhase(
         pre.cached
           ? "Loading validated cached result…"
-          : "Savant is reading the full corpus…",
+          : pre.context_mode === "graph_scoped" ? "Savant is reviewing linked-law evidence…" : "Savant is reading the full corpus…",
       );
       const response = await fetch("http://127.0.0.1:8000/api/trace/jobs", {
         method: "POST",
@@ -924,9 +932,10 @@ function App() {
           `http://127.0.0.1:8000/api/trace/jobs/${body.job_id}`,
         );
         job = await poll.json();
+        if (job.preview && !job.result) setLiveResult(job.preview);
         setJobPhase(
           job.status === "running"
-            ? "Savant is reading the full corpus…"
+            ? pre.context_mode === "graph_scoped" ? "Savant is reviewing linked-law evidence…" : "Savant is reading the full corpus…"
             : job.phase,
         );
       } while (job.status === "queued" || job.status === "running");
@@ -1096,7 +1105,7 @@ function App() {
                         <Sparkles />
                       </div>
                       <div>
-                        <span>LIVE SAVANT ANALYSIS · LOCALLY VALIDATED</span>
+                        <span>{liveResult.provider.model === "local_graph_review" ? liveResult.provider.finish_reason === "pending" ? "SOURCE-LINKED REVIEW · SAVANT ANALYSIS RUNNING" : "LOCAL GRAPH REVIEW · PROVIDER SCAN UNAVAILABLE" : "LIVE SAVANT ANALYSIS · LOCALLY VALIDATED"}</span>
                         <h2>{liveResult.executive_conclusion}</h2>
                       </div>
                     </div>

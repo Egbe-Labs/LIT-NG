@@ -11,6 +11,7 @@ import os
 import urllib.error
 import urllib.request
 import http.client
+import time
 from dataclasses import dataclass
 from typing import Any, Callable
 
@@ -80,24 +81,61 @@ class SavantClient:
     def __init__(
         self, api_key: str | None = None, base_url: str = DEFAULT_BASE_URL,
         timeout: float = 180.0,
+        max_elapsed: float | None = None,
         opener: Callable[..., Any] = urllib.request.urlopen,
     ) -> None:
         self.api_key = api_key or os.getenv("SUBQ_API_KEY", "")
         self.base_url = base_url.rstrip("/")
         self.timeout = timeout
+        self.max_elapsed = max_elapsed
         self.opener = opener
 
     def complete(self, payload: dict[str, Any]) -> SavantResult:
         if not self.api_key:
             raise SavantError("SUBQ_API_KEY is not configured")
+        payload = {**payload, "stream": True}
         request = urllib.request.Request(
             f"{self.base_url}/chat/completions",
             data=json.dumps(payload).encode("utf-8"), method="POST",
             headers={"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"},
         )
         try:
+            started = time.monotonic()
             with self.opener(request, timeout=self.timeout) as response:
-                data = json.loads(response.read())
+                content_type = response.headers.get("Content-Type", "") if hasattr(response, "headers") else ""
+                if "text/event-stream" not in content_type:
+                    return parse_response(json.loads(response.read()))
+                parts: list[str] = []
+                model = response_id = finish_reason = ""
+                usage: dict[str, Any] = {}
+                done = False
+                for raw_line in response:
+                    if self.max_elapsed is not None and time.monotonic() - started > self.max_elapsed:
+                        raise SavantError(f"Savant exceeded the {self.max_elapsed:g}s total runtime limit; provider outcome unknown")
+                    line = raw_line.decode("utf-8", "replace").strip()
+                    if not line.startswith("data:"):
+                        continue
+                    data_line = line[5:].strip()
+                    if data_line == "[DONE]":
+                        done = True
+                        break
+                    chunk = json.loads(data_line)
+                    model = chunk.get("model", model)
+                    response_id = chunk.get("id", response_id)
+                    usage = chunk.get("usage") or usage
+                    for choice in chunk.get("choices", []):
+                        delta = choice.get("delta") or {}
+                        content = delta.get("content")
+                        if content:
+                            parts.append(content)
+                        finish_reason = choice.get("finish_reason") or finish_reason
+                if not done:
+                    raise SavantError("Savant stream ended before [DONE]; provider outcome unknown")
+                if not parts:
+                    raise SavantError(f"Savant returned no visible answer (finish_reason={finish_reason}, usage={usage})")
+                if finish_reason == "length":
+                    raise SavantError(f"Savant answer was truncated (finish_reason=length, usage={usage})")
+                return SavantResult("".join(parts), model, finish_reason, usage, response_id)
         except urllib.error.HTTPError as exc:
             body = exc.read().decode("utf-8", "replace")[:2000]
             raise SavantError(f"Savant HTTP {exc.code}: {body}") from exc
